@@ -21,9 +21,8 @@ This script will:
 # ======================================================
 # 1. CONFIGURATION (for workshop simplicity we keep keys inline)
 # ======================================================
-
-QDRANT_HOST = "https://1bdbba78-17ed-48c4-951d-4b76a24d3c42.eu-west-2-0.aws.cloud.qdrant.io:6333"
-QDRANT_API_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2Nlc3MiOiJtIn0.AS3AsHWwQ-8JHNl4VRkuW1pya47XdXc20WIq6UVe17U"
+QDRANT_HOST = "your-qdrant-cluster-url-here"
+QDRANT_API_KEY = "your-qdrant-api-key-here"
 
 COLLECTION_NAME = "marine_kb_local"
 EMBEDDING_SIZE = 384  
